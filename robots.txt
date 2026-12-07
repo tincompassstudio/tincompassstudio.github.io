@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tincompassstudio.github.io/sitemap.xml
